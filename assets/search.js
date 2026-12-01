@@ -103,6 +103,12 @@ const SEARCH_INDEX = [
 "snippet": "# apply playbook \u2014 end-to-end job search sop\n\na repeatable workflow for each job application. goal: maximize signal per application, minimize wasted effort.\n\n---\n\n## phase 0: setup (one-time, already ..."
 },
 {
+"title": "Bang's Career Preferences & Rules",
+"category": "knowledge",
+"url": "knowledge/bang_preferences.html",
+"snippet": "# bang's career preferences & rules\n\n**permanent rules for noorman yulizar prabowo (bang) \u2014 applies across all job applications and sessions.**\n\n**last updated:** 2026-12-01\n\n---\n\n## relocation\n\n**rul..."
+},
+{
 "title": "Target Companies",
 "category": "knowledge",
 "url": "knowledge/companies_target.html",
